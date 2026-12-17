@@ -1,0 +1,1 @@
+export { useRecords } from '../context/RecordsContext.jsx';
